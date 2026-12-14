@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 
 # Basic Student Information Management System
 
@@ -57,3 +58,7 @@ rust-final-exam/
 ## Author
 
 Abdul Majed
+=======
+# rust-final-exam
+Basic Student Information Management System using Rust
+>>>>>>> f9dba756c162ad3e40f4846b1ec3147e54e3bd75
